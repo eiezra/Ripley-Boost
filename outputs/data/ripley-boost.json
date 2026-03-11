@@ -1,0 +1,245 @@
+{
+  "brand": "Ripley Boost",
+  "tagline": "Formando a los futuros líderes de Ripley Retail",
+  "hero": {
+    "title": "Ripley Boost",
+    "subtitle": "Formando a los futuros líderes de Ripley Retail",
+    "description": "Un programa estratégico orientado a encontrar y formar talento de alto potencial con conocimiento integral del negocio, para proyectarlo como el liderazgo futuro de Ripley Retail."
+  },
+  "objetivo": {
+    "titulo": "Qué buscamos",
+    "descripcion": "Encontrar y formar talento de alto potencial con conocimiento integral de Ripley Retail para proyectarlos como futuros líderes del negocio.",
+    "pilares": [
+      {
+        "numero": 1,
+        "titulo": "Atraer mejor talento",
+        "descripcion": "Identificar y seleccionar talento de alto potencial a través de un proceso exigente y diferenciador.",
+        "icon": "magnet"
+      },
+      {
+        "numero": 2,
+        "titulo": "Desarrollar",
+        "descripcion": "Entregar una experiencia de aprendizaje planificado y acelerado con exposición a las áreas clave del negocio.",
+        "icon": "rocket"
+      },
+      {
+        "numero": 3,
+        "titulo": "Escalar",
+        "descripcion": "Consolidar un modelo replicable para formar futuros líderes de la compañía.",
+        "icon": "chart"
+      }
+    ]
+  },
+  "funnel": {
+    "titulo": "Proceso de Selección",
+    "subtitulo": "Un proceso exigente, objetivo y estandarizado que parte con +400 postulaciones y filtra hasta encontrar a los mejores.",
+    "nota": "El proceso va acompañado de pautas de evaluación claras, objetivas y estandarizadas para todas las etapas.",
+    "etapas": [
+      {
+        "id": "postulaciones",
+        "nombre": "Postulaciones",
+        "cantidad": 400,
+        "prefix": "+",
+        "fecha": "",
+        "descripcion": "Convocatoria abierta a talento de alto potencial interesado en construir una carrera integral en Ripley Retail.",
+        "detalles": []
+      },
+      {
+        "id": "tryout",
+        "nombre": "Boost Try Out",
+        "cantidad": 56,
+        "prefix": "",
+        "fecha": "13 de marzo",
+        "descripcion": "Tests estandarizados que miden potencial, calce con el rol y con la cultura.",
+        "detalles": [
+          "Evaluar principios de cultura positiva y \"dueño del juego\"",
+          "Aplicación de pruebas de habilidades y potencial"
+        ]
+      },
+      {
+        "id": "summit",
+        "nombre": "Boost Summit",
+        "cantidad": 20,
+        "prefix": "",
+        "fecha": "19 de marzo",
+        "descripcion": "La instancia más selectiva del proceso. Participan gerentes y sponsors.",
+        "detalles": [
+          "Evaluar pensamiento estratégico e integralidad",
+          "Aplicación de casos de negocio",
+          "Participan gerentes y sponsor"
+        ]
+      },
+      {
+        "id": "entrevistas",
+        "nombre": "Entrevistas 1:1",
+        "cantidad": 8,
+        "prefix": "",
+        "fecha": "",
+        "descripcion": "Profundización en señales observadas durante las evaluaciones previas.",
+        "detalles": [
+          "Señales observadas en evaluaciones",
+          "Expectativas mutuas",
+          "Nivel de criterio y autonomía"
+        ]
+      },
+      {
+        "id": "seleccion",
+        "nombre": "Selección Final",
+        "cantidad": 3,
+        "prefix": "",
+        "fecha": "",
+        "descripcion": "Selección de los candidatos finales que ingresarán al programa.",
+        "detalles": [
+          "Selección de 3 candidatos",
+          "Definición de back-ups",
+          "Cierre formal del proceso"
+        ]
+      }
+    ]
+  },
+  "evaluaciones": {
+    "titulo": "Metodología de Assessment",
+    "subtitulo": "Pautas de evaluación claras, objetivas y estandarizadas en todas las etapas.",
+    "bloques": [
+      {
+        "nombre": "Evaluación Kudert",
+        "dimensiones": [
+          { "nombre": "Nivel de exigencia", "valor": 90 },
+          { "nombre": "Autonomía esperada", "valor": 85 },
+          { "nombre": "Niveles de razonamiento", "valor": 88 },
+          { "nombre": "Ajuste a la cultura", "valor": 92 }
+        ]
+      },
+      {
+        "nombre": "Evaluación de Potencial",
+        "dimensiones": [
+          { "nombre": "Habilidad", "valor": 87 },
+          { "nombre": "Agilidad de aprendizaje", "valor": 91 },
+          { "nombre": "Aspiración", "valor": 85 }
+        ]
+      }
+    ]
+  },
+  "desarrollo": {
+    "titulo": "Ruta Planificada de Desarrollo",
+    "subtitulo": "Una experiencia de aprendizaje diseñada, no improvisada. Cada etapa construye una capa distinta del perfil del booster.",
+    "duracion_total": "36 a 48 meses",
+    "etapas": [
+      {
+        "nombre": "Bootcamp",
+        "duracion": "1 mes",
+        "meses": 1,
+        "descripcion": "Inmersión inicial intensiva en la cultura, operación y visión estratégica de Ripley Retail.",
+        "icon": "flag"
+      },
+      {
+        "nombre": "Ejecución & Terreno",
+        "duracion": "8 – 12 meses",
+        "meses": 10,
+        "descripcion": "Contacto directo con la operación diaria, entendiendo los procesos desde la ejecución en tienda y terreno.",
+        "icon": "store"
+      },
+      {
+        "nombre": "Planificación",
+        "duracion": "8 – 12 meses",
+        "meses": 10,
+        "descripcion": "Inmersión en la lógica de planificación comercial, proyecciones y toma de decisiones basada en datos.",
+        "icon": "calendar"
+      },
+      {
+        "nombre": "Oferta / Categoría",
+        "duracion": "8 – 12 meses",
+        "meses": 10,
+        "descripcion": "Comprensión del negocio desde la gestión de categorías, surtido, pricing y estrategia de oferta comercial.",
+        "icon": "tag"
+      },
+      {
+        "nombre": "Omnicanalidad & e-Commerce",
+        "duracion": "8 – 12 meses",
+        "meses": 10,
+        "descripcion": "Visión integral del canal digital, su articulación con tienda y la estrategia omnicanal del negocio.",
+        "icon": "globe"
+      }
+    ]
+  },
+  "gerenciaHome": {
+    "titulo": "Gerencia HOME & Trabajo Transversal",
+    "subtitulo": "Cada booster tendrá una gerencia HOME donde se integrará al equipo y desarrollará su trabajo diario. Desde ahí impulsará proyectos con otras áreas del negocio.",
+    "mensajes": [
+      "Existe un anclaje principal, no una lógica caótica de rotaciones sueltas.",
+      "La transversalidad es deliberada y planificada.",
+      "La experiencia conecta decisiones comerciales, operacionales, financieras y omnicanal.",
+      "La gerencia HOME da pertenencia, foco y base de desarrollo."
+    ],
+    "configuraciones": [
+      {
+        "nombre": "Gerencia Operaciones Tiendas",
+        "short": "Op. Tiendas",
+        "conexiones": ["Proc. Comerciales", "Supply", "Planificación", "Revenue & Precios", "Control de Gestión", "Estrategia"]
+      },
+      {
+        "nombre": "Gerencia Planificación",
+        "short": "Planificación",
+        "conexiones": ["Control de Gestión", "Proc. Comerciales", "Op. Tiendas", "Negocios Blandos", "Negocios Duros"]
+      },
+      {
+        "nombre": "Gerencias de Negocios",
+        "short": "Negocios",
+        "conexiones": ["Negocios Duros", "Negocios Blandos", "Planificación", "Control de Gestión", "Op. Comerciales", "E-Commerce"]
+      },
+      {
+        "nombre": "Gerencia E-Commerce",
+        "short": "E-Commerce",
+        "conexiones": ["Operaciones", "Planificación", "Negocios Blandos / Duros", "Control de Gestión"]
+      }
+    ]
+  },
+  "rolLider": {
+    "titulo": "Rol del Líder",
+    "subtitulo": "Ripley Boost cuenta con diseño, seguimiento y acompañamiento de un equipo integral. Sin embargo, el desarrollo real de los boosters ocurre en las áreas. El rol de los líderes es clave para que el programa cumpla con el estándar y los resultados esperados.",
+    "bloques": [
+      {
+        "numero": 1,
+        "titulo": "Compromiso con el programa",
+        "items": [
+          "Participar en instancias clave: evaluaciones, entrevistas e hitos del programa.",
+          "Reforzar el relato del programa dentro de sus equipos.",
+          "Resguardar el espacio del participante y la prioridad que requiere esta experiencia durante su paso por el área."
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Comunicación constante",
+        "items": [
+          "Mantener una relación cercana con el participante.",
+          "Facilitar su integración y generación de redes en el negocio.",
+          "Mantener coordinación permanente con el equipo de HR Boost."
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Seguimiento y desarrollo",
+        "items": [
+          "Entregar feedback oportuno y espacios de mentoría.",
+          "Acompañar el proceso de aprendizaje en el área, levantando posibles alertas.",
+          "Apoyar el seguimiento del programa compartiendo información clave con HR Boost."
+        ]
+      }
+    ]
+  },
+  "kpis": [
+    { "valor": 400, "prefix": "+", "suffix": "", "label": "Postulaciones" },
+    { "valor": 56, "prefix": "", "suffix": "", "label": "Candidatos Try Out" },
+    { "valor": 20, "prefix": "", "suffix": "", "label": "Candidatos Summit" },
+    { "valor": 8, "prefix": "", "suffix": "", "label": "Entrevistas 1:1" },
+    { "valor": 3, "prefix": "", "suffix": "", "label": "Seleccionados finales" },
+    { "valor": 1, "prefix": "", "suffix": " mes", "label": "Bootcamp inicial" },
+    { "valor": 48, "prefix": "36–", "suffix": "", "label": "Meses de ruta total" },
+    { "valor": 4, "prefix": "", "suffix": "", "label": "Etapas de desarrollo" }
+  ],
+  "cierre": {
+    "mensaje_principal": "Ripley Boost no busca llenar vacantes.",
+    "mensaje_secundario": "Busca construir el liderazgo futuro del negocio.",
+    "bajada": "Una experiencia rigurosa, transversal y planificada para formar a los futuros líderes de Ripley Retail."
+  }
+}

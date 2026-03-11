@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentaciones — Plataforma de Pitch Decks</title>
+  <meta name="description" content="Plataforma interactiva de presentaciones corporativas.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    :root {
+      --bg: #08080e;
+      --bg-card: #12121e;
+      --border: rgba(217,70,168,0.08);
+      --border-hover: rgba(217,70,168,0.3);
+      --text: #f2f0f8;
+      --text-sec: #a8a0be;
+      --text-muted: #5e5878;
+      --accent: #d946a8;
+      --accent2: #7c3aed;
+      --gradient: linear-gradient(135deg, #d946a8, #7c3aed);
+    }
+    html { -webkit-font-smoothing:antialiased; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Background */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(217,70,168,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(217,70,168,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+    .bg-glow {
+      position: fixed;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+    }
+    .bg-glow--1 { top: 10%; left: 20%; background: rgba(217,70,168,0.06); }
+    .bg-glow--2 { bottom: 10%; right: 15%; background: rgba(124,58,237,0.05); }
+
+    /* Content */
+    .landing { position: relative; z-index: 1; max-width: 900px; width: 100%; text-align: center; }
+
+    .landing__label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--accent);
+      border: 1px solid rgba(217,70,168,0.2);
+      padding: 0.5rem 1.5rem;
+      border-radius: 100px;
+      margin-bottom: 2rem;
+    }
+
+    .landing__title {
+      font-family: 'Sora', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .landing__subtitle {
+      color: var(--text-sec);
+      font-size: 1.1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    /* Cards Grid */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; width: 100%; }
+
+    .brand-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .brand-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-hover);
+      box-shadow: 0 20px 60px rgba(217,70,168,0.1);
+    }
+
+    .brand-card__glow {
+      position: absolute;
+      top: -50%;
+      right: -30%;
+      width: 200px;
+      height: 200px;
+      background: var(--gradient);
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    .brand-card:hover .brand-card__glow { opacity: 0.08; }
+
+    .brand-card__badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      background: var(--gradient);
+      color: white;
+      padding: 0.35rem 0.9rem;
+      border-radius: 100px;
+      margin-bottom: 1.5rem;
+    }
+
+    .brand-card__title {
+      font-family: 'Sora', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, #fff 40%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .brand-card__desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .brand-card__arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: gap 0.3s ease;
+    }
+    .brand-card:hover .brand-card__arrow { gap: 0.8rem; }
+
+    .brand-card--placeholder {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 4rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+
+  <div class="landing">
+    <span class="landing__label">Plataforma de Presentaciones</span>
+    <h1 class="landing__title">Pitch Decks Interactivos</h1>
+    <p class="landing__subtitle">Experiencias inmersivas para comunicar estrategia, programas y resultados.</p>
+
+    <div class="cards">
+      <!-- Ripley Boost -->
+      <a href="/brands/ripley-boost/" class="brand-card">
+        <div class="brand-card__glow"></div>
+        <span class="brand-card__badge">Activo</span>
+        <h2 class="brand-card__title">Ripley Boost</h2>
+        <p class="brand-card__desc">Programa de alto potencial para futuros líderes del negocio. Selección exigente, ruta planificada y desarrollo integral.</p>
+        <span class="brand-card__arrow">
+          Ver presentación
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <!-- Placeholder -->
+      <div class="brand-card brand-card--placeholder">
+        <span class="brand-card__badge" style="background:rgba(255,255,255,0.1);">Próximamente</span>
+        <h2 class="brand-card__title" style="-webkit-text-fill-color:var(--text-muted);background:none;">Nueva Presentación</h2>
+        <p class="brand-card__desc">Agrega más presentaciones a esta plataforma con la misma arquitectura y diseño.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Plataforma de presentaciones interactivas</p>
+  </div>
+
+</body>
+</html>
